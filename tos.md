@@ -2,7 +2,7 @@
 
 **Last Updated:** January 1, 2027
 
-By inviting **ワンダ** ("the Bot") to your Discord server or using its commands, you agree to be bound by the following terms.
+By inviting **Wanda** ("the Bot") to your Discord server or using its commands, you agree to be bound by the following terms.
 
 ### 1. Usage Conditions
 * You must comply with [Discord's Terms of Service](https://discord.com/terms) and [Discord's Community Guidelines](https://discord.com/guidelines) while using the Bot.
